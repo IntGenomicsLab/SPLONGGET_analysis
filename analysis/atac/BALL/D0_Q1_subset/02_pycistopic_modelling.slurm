@@ -5,7 +5,7 @@
 #SBATCH -p partition
 #SBATCH --mem 270G
 #SBATCH --time=10:00:00
-#SBATCH --cluster wice
+#SBATCH --cluster cluster
 #SBATCH --mail-type=FAIL,END
 #SBATCH --mail-user=mail@mail.mail
 #SBATCH --job-name="cistopic_modelling"
