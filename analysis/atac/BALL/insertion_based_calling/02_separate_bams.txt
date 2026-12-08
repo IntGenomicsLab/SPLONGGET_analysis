@@ -1,0 +1,4 @@
+/path/to/single_cell_toolkit/split_bams_per_cluster_htslib \
+--sample_bam /path/to/project/atac/revision/macs3_calling/input/sample_bam.tsv \
+--cluster_cb_sample /path/to/project/atac/revision/macs3_calling/input/cluster_cb_sample.tsv \
+--output_prefix /path/to/project/atac/revision/macs3_calling/bam_sep/
