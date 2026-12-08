@@ -33,7 +33,6 @@ Alternative peak calling on Tn5 cut sites (MACS3) per cell type, compared with t
 - `BALL/insertion_based_calling/01_prepare_input_files.ipynb` - create the barcode / cell type annotation and sample-to-BAM tables used to split the BAM per cell type (v2: all normal cells pooled together) <br>
 - `BALL/insertion_based_calling/02_separate_bams.txt` - command to split the BAMs per cell type with `split_bams_per_cluster_htslib` ([single_cell_toolkit](https://github.com/aertslab/single_cell_toolkit)) <br>
 - `BALL/insertion_based_calling/03_peak_calling.slurm` - MACS3 cut-site peak calling per cell type (slurm array, one task per cell type) <br>
-- `BALL/insertion_based_calling/04_pycistopic-custom1000.ipynb` - pycistopic on the MACS3 peaks, using the fragment files restricted to reads below 1 kbp <br>
 - `BALL/insertion_based_calling/04_pycistopiccustom-all-reads-macs3-all-reads.ipynb` - pycistopic on the MACS3 peaks, using the fragment files with all reads <br>
 - `BALL/insertion_based_calling/xx_nano_atac_style_fragment_file.slurm` - nanoATAC-style fragment files per sample (slurm array): for each read with a valid barcode and MAPQ >= 30, a 30 bp fragment at each Tn5 insertion site (read start and end); output is a sorted, bgzipped and tabix-indexed `fragments.tsv.gz` (`fragments_custom/`), used as input for `04_pycistopiccustom-all-reads-macs3-all-reads.ipynb` <br>
 
